@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">Eco Humus</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="title_home">Home</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_notification">Notification</string>
+    <string name="app_title">Harvest Bin</string>
+    //ph level
+    <string name="ph_level"> PH LEVEL</string>
+    <string name="range_of_ph">The ideal pH range for compost is between 5.5 and 8.0.\n\nThis range supports optimal microbial activity for efficient decomposition.</string>
+    <string name="ph_level_tips">TIPS FOR MAINTAINING PH LEVEL</string>
+    <string name="ph_level_tips_2">Diverse Materials: Mix a variety of green (nitrogen-rich) and brown (carbon-rich) materials. Greens include vegetable scraps and grass clippings, while browns include leaves and cardboard.\n\nAdd Lime Sparingly: If the compost is too acidic, add lime or calcium carbonate sparingly. Be careful not to overdo it, as this can shift the pH too much.\n\nEggshells: Crushed eggshells can help neutralize acidity naturally.\n\nMonitor Moisture: Keep the compost moist but not waterlogged. Excess water can lead to anaerobic conditions, affecting pH negatively.\n\nTurn Regularly: Aerate the compost by turning it regularly. This helps maintain even decomposition and pH balance.\n\npH Testing: Periodically test the compost\'s pH using a soil test kit to catch any imbalances early.\n\nAvoid Pine Needles: Avoid adding too many pine needles or other acidic materials that can lower pH levels excessively.\n</string>
+    //temparature
+    <string name="temp">TEMPARATURE\n</string>
+    <string name="range_of_temp">For composting, the ideal temperature range is between 55°C and 70°C (131°F and 158°F) during the active composting phase. </string>
+    <string name="tem_tips_2">To keep the temperature just right in your compost pile, you can:\n\nTurn It Regularly: Aerate the compost by turning it every few days. This introduces oxygen, which helps microorganisms thrive and generate heat.\n\nMonitor Moisture: Keep it as damp as a wrung-out sponge. Too much water cools it down; too little dries it out and halts decomposition.\n\nBalance Ingredients: Mix green (nitrogen-rich) materials like food scraps with brown (carbon-rich) materials like leaves. The right balance encourages microbial activity.\n\nInsulate: In colder months, cover your compost pile with a tarp or add extra layers of straw or leaves to retain heat.\n\nSize Matters: A compost pile that’s at least 3x3 feet generates more heat than a smaller one.</string>
+    <string name="temp_tips">TIPS FOR MAINTAINING TEMPARATURE\n</string>
+    //moisture
+    <string name="moist">MOISTURE\n</string>
+    <string name="range_of_moist">Aim for 40-60% moisture:</string>
+    <string name="moist_tips">TIPS FOR MAINTAING MOISTURE</string>
+    <string name="moist_tips_2">Squeeze Test: Regularly check the moisture by grabbing a handful and squeezing. It should feel like a damp sponge—moist but not dripping.\n\nWater Evenly: If it’s dry, sprinkle water evenly over the pile and mix well.\n\nCover Up: Use a tarp to cover your compost during heavy rain to prevent it from getting too soggy.\n\nAdd Brown Materials: If it’s too wet, mix in dry, brown materials like leaves, straw, or shredded paper to absorb excess moisture.\n\nTurn the Pile: Turning the compost helps distribute moisture evenly and aerate the pile.</string>
+    //tips
+    <string name="tips_1">Choose the Right Spot: Pick a dry, shady spot near a water source for your compost pile or bin.</string>
+    <string name="tips_2">Balance Your Browns and Greens: Layer brown (carbon-rich) materials like leaves and cardboard with green (nitrogen-rich) materials like vegetable scraps and grass clippings.</string>
+    <string name="tips_3">Keep It Moist: Like a damp sponge—if it’s too dry, add water; too wet, add more browns.</string>
+    <string name="_tips4">Turn Regularly: Aerate your compost by turning it every few days to speed up decomposition.</string>
+    <string name="tips_5">Chop It Up: Smaller pieces of organic material decompose faster, so chop up any large items before adding them.</string>
+    <string name="tips_6">Avoid These: Don’t compost meat, dairy, or oily foods—they attract pests and can create odor issues.</string>
+    <string name="tips_7">Patience is Key: Good compost takes time, usually 2-3 months for hot composting or 6 months to a year for cold composting.</string>
+    <string name="title_notifications">Notifications</string>
+    <string name="tips_title">TIPS</string>
+    <string name="temp_title">TEMPARATURE</string>
+    <string name="soil_moisture_format">Soil Moisture Value: %s</string>
+    <string name="temperature_format">Temperature: %s °C</string>
+    <string name="humidity_format">Humidity: %s %%</string>
+    <string name="ph_format">pH: %1$s</string>
+    <string name="gas_value_format">Gas Value: %1$s</string>
+    <string name="range_of_mq6">"Range for gases is less than 100 for mq6 and 10 to 50 for mq9 "</string>
+    <string name="gas_tips">Aeration: Turn compost regularly to ensure oxygen flow and prevent methane production.\n\nMoisture Control: Keep compost moist like a wrung-out sponge to avoid anaerobic conditions.\n\nBalanced Materials: Use a proper C:N ratio (30:1) with enough carbon (browns) and nitrogen (greens).\n\nTemperature Control: Maintain 50°C to 60°C (122°F to 140°F) for optimal microbial activity.\n\nAvoid Excess Nitrogen: Limit nitrogen-rich materials to prevent ammonia buildup.\n\npH Balance: Keep pH between 6.0 and 8.0 for healthy decomposition.\n\nAvoid Fats/Oils: Do not add animal fats or greasy foods to avoid anaerobic conditions.\n\nUse Gas Scrubbers: For large operations, use biogas systems to capture harmful gases.\n\nAdd Beneficial Microorganisms: Encourage healthy microbes to promote aerobic decomposition.\n\nMonitor Odors: Address bad smells (ammonia, rotten egg) by turning compost and adjusting moisture.\n\nRegular Turning: Turn the pile weekly for better air circulation and gas control.</string>
+    <string name="gases_tips">TIPS FOR MAINTAINING GASES</string>
+    <string name="materials">Materials for Composting:</string>
+    <string name="materials_1"><![CDATA[Fruit & vegetable scraps: Peels, cores, trimmings\nGrass clippings: Fresh (avoid pesticide-treated)\nCoffee grounds: Used grounds\nTea bags: Compostable types\nFresh plant clippings: Leaves, stems, etc.\nManure: Herbivore (aged)\nSeaweed: Fresh or dried\nAquarium water: Free from chemicals]]></string>
+    <string name="materials_2">Dry leaves: Shredded\nStraw or hay: Carbon-rich\nShredded newspaper/cardboard: Plain, non-glossy\nWood chips/sawdust: Untreated wood\nPine needles: Use in moderation\nCorn stalks/cobs: After harvest\nTwigs/branches: Broken down or shredded\n</string>
+    <string name="materials_3"><![CDATA[Eggshells: Crushed\nHair & fur: Human/pet hair\nCotton fabric: Untreated rags or clothes\nNut shells: Almond, walnut, etc.\nWood ash: Small amounts (raises pH)]]></string>
+    <string name="materials_4">Meat, dairy, fats: Attract pests, slow decomposition\nDiseased plants: Can spread diseases\nWeeds with seeds: May reseed\nChemical-treated materials: E.g., treated wood, synthetic inks\nPet waste: Especially from carnivores</string>
+</resources>

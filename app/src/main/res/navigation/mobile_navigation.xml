@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/home">
+
+
+    <fragment
+        android:id="@+id/home"
+        android:name="com.venky.ecohumus.fragments.HomeFragment"
+        android:label="home"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_home_to_moisture2"
+            app:destination="@id/moisture2" />
+        <action
+            android:id="@+id/action_home_to_ph"
+            app:destination="@id/ph" />
+        <action
+            android:id="@+id/action_home_to_tips2"
+            app:destination="@id/tips2" />
+        <action
+            android:id="@+id/action_home_to_temperature"
+            app:destination="@id/temperature0" />
+        <action
+            android:id="@+id/action_home_to_materials"
+            app:destination="@id/materials" />
+        <action
+            android:id="@+id/action_home_to_gas"
+            app:destination="@id/gas" />
+    </fragment>
+    <fragment
+        android:id="@+id/moisture2"
+        android:name="com.venky.ecohumus.fragments.MoistureFragment"
+        android:label="fragment_moisture"
+        tools:layout="@layout/fragment_moisture" />
+    <fragment
+        android:id="@+id/ph"
+        android:name="com.venky.ecohumus.fragments.PhFragment"
+        android:label="fragment_ph"
+        tools:layout="@layout/fragment_ph" />
+    <fragment
+        android:id="@+id/tips2"
+        android:name="com.venky.ecohumus.fragments.tips"
+        android:label="fragment_tips"
+        tools:layout="@layout/fragment_tips" />
+    <fragment
+        android:id="@+id/temperature0"
+        android:name="com.venky.ecohumus.fragments.TemperatureFragment"
+        android:label="temperature"
+        tools:layout="@layout/fragment_temprature"/>
+    <fragment
+        android:id="@+id/notificationFragment"
+        android:name="com.venky.ecohumus.fragments.NotificationFragment"
+        android:label="NotificationFragment"
+        tools:layout="@layout/fragment_notification"/>
+    <fragment
+        android:id="@+id/materials"
+        android:name="com.venky.ecohumus.fragments.materials"
+        android:label="fragment_materials"
+        tools:layout="@layout/fragment_materials" />
+    <fragment
+        android:id="@+id/gas"
+        android:name="com.venky.ecohumus.fragments.GasFragment"
+        android:label="fragment_gas"
+        tools:layout="@layout/fragment_gas" />
+</navigation>
